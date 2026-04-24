@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CampusCash — Student Allowance Planner</title>
+  <link rel="stylesheet" href="Test.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-icon">🌳</span>
+        <span class="brand-name">CampusCash</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#home"    class="nav-link active">Home</a>
+        <a href="#profile" class="nav-link">Profile</a>
+        <a href="#budget"  class="nav-link">Budget</a>
+        <a href="#summary" class="nav-link">Summary</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-eyebrow">🌳 Your personal allowance planner</p>
+      <h1 class="hero-title">Plan smarter,<br><em>spend happier.</em></h1>
+      <p class="hero-sub">Plan your allowance, set budgets, and see exactly where your money goes — all in one friendly place.</p>
+    </div>
+    <div class="hero-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+  </section>
+
+  <main class="main-content">
+
+    <section class="section" id="profile">
+      <div class="section-label">
+        <span class="label-dot"></span>
+        <span>Student Profile</span>
+      </div>
+      <h2 class="section-title">Your profile ID</h2>
+
+      <div class="id-card-wrapper">
+        <div class="id-card">
+
+          <div class="id-top-header">
+            <div class="phinma-logo">
+              <div class="logo-outer-ring">
+                <div class="logo-quadrant q1"></div>
+                <div class="logo-quadrant q2"></div>
+                <div class="logo-quadrant q3"></div>
+                <div class="logo-quadrant q4"></div>
+                <div class="logo-cross-h"></div>
+                <div class="logo-cross-v"></div>
+                <div class="logo-stripe s1"></div>
+                <div class="logo-stripe s2"></div>
+                <div class="logo-stripe s3"></div>
+              </div>
+            </div>
+            <div class="id-school-text">
+              <p class="id-school-name">PHINMA EDUCATION</p>
+              <p class="id-school-tagline">MAKING LIVES BETTER THROUGH EDUCATION</p>
+            </div>
+          </div>
+
+          <div class="id-photo-section">
+            <div class="id-photo-frame">
+              <span class="id-photo-icon">🧑‍💻</span>
+            </div>
+          </div>
+
+          <div class="id-signature-row">
+            <p class="id-sig-text">jumaoas</p>
+          </div>
+
+          <div class="id-teal-band">
+            <p class="id-full-name">ASSI S. JUMAO-AS</p>
+            <p class="id-number">ID NO. 02-2526-020162</p>
+          </div>
+
+          <div class="id-dark-bar">
+            <p class="id-course">B.S. Information Technology</p>
+            <p class="id-validity-text">Valid for S.Y. 2025–2029</p>
+          </div>
+
+          <div class="id-allowance-strip">
+            <div class="id-allowance-item">
+              <span class="allowance-lbl">Weekly</span>
+              <span class="allowance-val">₱ 375.00</span>
+            </div>
+            <div class="id-divider-v"></div>
+            <div class="id-allowance-item">
+              <span class="allowance-lbl">Monthly</span>
+              <span class="allowance-val">₱ 1,500.00 </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="summary">
+      <div class="section-label">
+        <span class="label-dot dot-teal"></span>
+        <span>Overview</span>
+      </div>
+      <h2 class="section-title">Allowance Summary</h2>
+
+      <div class="summary-grid">
+        <div class="summary-card total">
+          <div class="summary-icon-wrap"><span>💰</span></div>
+          <div class="summary-content">
+            <p class="summary-label">Total Allowance</p>
+            <p class="summary-amount">₱ 1,500.00</p>
+            <p class="summary-note">This month (April 2025)</p>
+          </div>
+          <div class="summary-arc arc-total"></div>
+        </div>
+        <div class="summary-card spent">
+          <div class="summary-icon-wrap"><span>🛍️</span></div>
+          <div class="summary-content">
+            <p class="summary-label">Total Spent</p>
+            <p class="summary-amount">₱ 1,089.00</p>
+            <p class="summary-note">64% of total budget</p>
+          </div>
+          <div class="summary-arc arc-spent"></div>
+        </div>
+        <div class="summary-card remaining">
+          <div class="summary-icon-wrap"><span>🌱</span></div>
+          <div class="summary-content">
+            <p class="summary-label">Remaining</p>
+            <p class="summary-amount">₱ 561.00</p>
+            <p class="summary-note">36% still available</p>
+          </div>
+          <div class="summary-arc arc-remaining"></div>
+        </div>
+        <div class="summary-card savings">
+          <div class="summary-icon-wrap"><span>🐷</span></div>
+          <div class="summary-content">
+            <p class="summary-label">Saved So Far</p>
+            <p class="summary-amount">₱ 300.00</p>
+            <p class="summary-note">Great job! Keep it up!</p>
+          </div>
+          <div class="summary-arc arc-savings"></div>
+        </div>
+      </div>
+
+      <div class="budget-progress-wrap">
+        <div class="progress-header">
+          <span class="progress-title">Monthly Budget Used</span>
+          <span class="progress-pct">64%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill"></div>
+        </div>
+        <div class="progress-legend">
+          <span>₱0</span>
+          <span>₱ 1,500</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="budget">
+      <div class="section-label">
+        <span class="label-dot dot-green"></span>
+        <span>Budget Planner</span>
+      </div>
+      <h2 class="section-title">Add a Budget Plan</h2>
+
+      <div class="form-card">
+        <div class="form-grid">
+          <div class="form-group span-2">
+            <label class="form-label" for="entry-title"><span class="label-icon">✏️</span> Entry Title</label>
+            <input type="text" id="entry-title" class="form-input" placeholder="e.g. Lunch at canteen…"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="entry-category"><span class="label-icon">🏷️</span> Category</label>
+            <div class="select-wrapper">
+              <select id="entry-category" class="form-input form-select">
+                <option value="" disabled selected>Choose category…</option>
+                <option>🍔 Food & Drinks</option>
+                <option>🚌 Transport</option>
+                <option>🏫 School Purposes</option>
+                <option>🎮 Entertainment</option>
+                <option>🐷 Savings</option>
+                <option>💡 Other</option>
+              </select>
+              <span class="select-arrow">▾</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="entry-amount"><span class="label-icon">💵</span> Amount (₱)</label>
+            <input type="number" id="entry-amount" class="form-input" placeholder="0.00" min="0"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="entry-date"><span class="label-icon">📅</span> Date</label>
+            <input type="date" id="entry-date" class="form-input"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="entry-notes"><span class="label-icon">📝</span> Notes (optional)</label>
+            <input type="text" id="entry-notes" class="form-input" placeholder="Any extra details…"/>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost">Clear</button>
+          <button type="button" class="btn btn-primary">+ Add Entry</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">
+        <span class="label-dot dot-sage"></span>
+        <span>Transactions</span>
+      </div>
+      <h2 class="section-title">Budget List</h2>
+
+      <div class="list-controls">
+        <div class="list-search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" class="list-search" placeholder="Search entries…"/>
+        </div>
+        <div class="list-filters">
+          <button class="filter-btn active">All</button>
+          <button class="filter-btn">Food & drinks</button>
+          <button class="filter-btn">Transportation</button>
+          <button class="filter-btn">School purposes</button>
+        </div>
+      </div>
+
+      <div class="budget-list">
+        <div class="budget-entry food">
+          <div class="entry-category-dot"></div>
+          <div class="entry-icon">🍔</div>
+          <div class="entry-details">
+            <p class="entry-title">Pang Snack</p>
+            <p class="entry-meta"><span class="entry-cat-badge food-badge">Food & Drinks</span><span class="entry-date">April 8, 2025</span></p>
+          </div>
+          <div class="entry-amount-wrap"><p class="entry-amount spent-amount">− ₱ 200.00</p></div>
+          <div class="entry-actions"><button class="entry-btn edit-btn">✏️</button><button class="entry-btn delete-btn">🗑️</button></div>
+        </div>
+
+        <div class="budget-entry transport">
+          <div class="entry-category-dot"></div>
+          <div class="entry-icon">🚌</div>
+          <div class="entry-details">
+            <p class="entry-title">Jeep plite</p>
+            <p class="entry-meta"><span class="entry-cat-badge transport-badge">Transport</span><span class="entry-date">April 8, 2025</span></p>
+          </div>
+          <div class="entry-amount-wrap"><p class="entry-amount spent-amount">− ₱ 60.00</p></div>
+          <div class="entry-actions"><button class="entry-btn edit-btn">✏️</button><button class="entry-btn delete-btn">🗑️</button></div>
+        </div>
+
+        <div class="budget-entry supplies">
+          <div class="entry-category-dot"></div>
+          <div class="entry-icon">🏫</div>
+          <div class="entry-details">
+            <p class="entry-title">Research printed document</p>
+            <p class="entry-meta"><span class="entry-cat-badge supplies-badge">School Supplies</span><span class="entry-date">April 7, 2025</span></p>
+          </div>
+          <div class="entry-amount-wrap"><p class="entry-amount spent-amount">− ₱ 90.00</p></div>
+          <div class="entry-actions"><button class="entry-btn edit-btn">✏️</button><button class="entry-btn delete-btn">🗑️</button></div>
+        </div>
+
+        <div class="budget-entry entertainment">
+          <div class="entry-category-dot"></div>
+          <div class="entry-icon">🎮</div>
+          <div class="entry-details">
+            <p class="entry-title">Mobile Legends Load</p>
+            <p class="entry-meta"><span class="entry-cat-badge entertainment-badge">Entertainment</span><span class="entry-date">April 6, 2025</span></p>
+          </div>
+          <div class="entry-amount-wrap"><p class="entry-amount spent-amount">− ₱ 99.00</p></div>
+          <div class="entry-actions"><button class="entry-btn edit-btn">✏️</button><button class="entry-btn delete-btn">🗑️</button></div>
+        </div>
+
+        <div class="budget-entry savings">
+          <div class="entry-category-dot"></div>
+          <div class="entry-icon">🐷</div>
+          <div class="entry-details">
+            <p class="entry-title">Tigom</p>
+            <p class="entry-meta"><span class="entry-cat-badge savings-badge">Savings</span><span class="entry-date">April 5, 2025</span></p>
+          </div>
+          <div class="entry-amount-wrap"><p class="entry-amount save-amount">+ ₱ 300.00</p></div>
+          <div class="entry-actions"><button class="entry-btn edit-btn">✏️</button><button class="entry-btn delete-btn">🗑️</button></div>
+        </div>
+
+        <div class="budget-entry food">
+          <div class="entry-category-dot"></div>
+          <div class="entry-icon">🍔</div>
+          <div class="entry-details">
+            <p class="entry-title">Minute Burger</p>
+            <p class="entry-meta"><span class="entry-cat-badge food-badge">Food & Drinks</span><span class="entry-date">April 4, 2025</span></p>
+          </div>
+          <div class="entry-amount-wrap"><p class="entry-amount spent-amount">− ₱ 150.00</p></div>
+          <div class="entry-actions"><button class="entry-btn edit-btn">✏️</button><button class="entry-btn delete-btn">🗑️</button></div>
+        </div>
+
+        <div class="budget-entry transport">
+          <div class="entry-category-dot"></div>
+          <div class="entry-icon">💡</div>
+          <div class="entry-details">
+            <p class="entry-title">Utang kay klasmeyt -📝 Notes: nakautang ko last sem</p>
+            <p class="entry-meta"><span class="entry-cat-badge transport-badge">Other</span><span class="entry-date">April 3, 2025</span></p>
+          </div>
+          <div class="entry-amount-wrap"><p class="entry-amount spent-amount">− ₱ 40.00</p></div>
+          <div class="entry-actions"><button class="entry-btn edit-btn">✏️</button><button class="entry-btn delete-btn">🗑️</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section chart-section">
+      <div class="section-label">
+        <span class="label-dot dot-teal"></span>
+        <span>Spending Breakdown</span>
+      </div>
+      <h2 class="section-title">Where Your Money Goes</h2>
+
+      <div class="chart-container">
+        <div class="pie-wrap">
+          <div class="pie-chart"></div>
+          <div class="pie-center">
+            <p class="pie-center-amount">1,089.00</p>
+            <p class="pie-center-label">Spent</p>
+          </div>
+        </div>
+
+        <div class="chart-legend">
+          <p class="legend-title">Categories</p>
+          <div class="legend-item">
+            <span class="legend-dot food-dot"></span>
+            <div class="legend-info"><span class="legend-name">Food & Drinks</span><span class="legend-pct">38%</span></div>
+            <div class="legend-bar-wrap"><div class="legend-bar food-bar" style="width:38%"></div></div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot transport-dot"></span>
+            <div class="legend-info"><span class="legend-name">Transport</span><span class="legend-pct">15%</span></div>
+            <div class="legend-bar-wrap"><div class="legend-bar transport-bar" style="width:15%"></div></div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot supplies-dot"></span>
+            <div class="legend-info"><span class="legend-name">School Supplies</span><span class="legend-pct">22%</span></div>
+            <div class="legend-bar-wrap"><div class="legend-bar supplies-bar" style="width:22%"></div></div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot entertainment-dot"></span>
+            <div class="legend-info"><span class="legend-name">Entertainment</span><span class="legend-pct">18%</span></div>
+            <div class="legend-bar-wrap"><div class="legend-bar entertainment-bar" style="width:18%"></div></div>
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot other-dot"></span>
+            <div class="legend-info"><span class="legend-name">Other</span><span class="legend-pct">7%</span></div>
+            <div class="legend-bar-wrap"><div class="legend-bar other-bar" style="width:7%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">🌳</span>
+        <span class="brand-name">Spendly</span>
+      </div>
+      <p class="footer-tagline">Made with 💚 for student budgeters everywhere.</p>
+      <p class="footer-note">© 2025 Spendly — Student Allowance Planner</p>
+    </div>
+  </footer>
+
+</body>
+</html>
